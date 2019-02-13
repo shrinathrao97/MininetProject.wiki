@@ -1,26 +1,12 @@
-## GitHub Quickstart
-Git is a version control software! It helps us track changes to each individual file in a project and it allows us to collaborate! This is a quick guide to github for those who are new here! 
+# Mininet Project # 
 
-Download the handy dandy windows app!
-Link: https://desktop.github.com/
+***
+### Overview
+This project was meant to simulate a streaming application using mininet (the standard mininet VMware image) and Python. Here there are three hosts, A, B, C. A simulates our player, B is our device and C is a server. The interaction goes as follows:
 
-* ### Repository (Repo)
-  * A collection of tracked files! Like our current project!
-* ### Clone
-  * Cloning a branch means to download the repo as it was in the selected version
-* ### Branch
-  * An offshoot of the main repo. Someone "branched" off from the original file-set (master) and made changes to it in their own "branch". These changes are later merged into the main/master branch
-  * Don't be afraid to branch and work, in fact **you should**! The only rule here is that anything in the master (the original main branch) branch is deploy-able/ship-able!
-* ### Commit
-  * The rule: every time you make changes, you make a commit. You are recording changes in your own local branch. This helps us keep track of what was done and by who! We can even roll back changes! 
-  * A message is usually associated with the commit, it helps us summarize what was done in this set of changes!
-* ### Push
-  * If committing is recording changes, pushing is actually updating your branch on the online repo!
-* ### Pull
-  * Pulling is the equivalent of updating your current branch to see what your friends have added in
-
-_That's all folks! If you have any other questions, go ahead and leave them in the programmer chat and I'm sure one of us can help you!_
-_~Kshaya_
-
-
-
+* A asks C for a list of files to stream (in this case text files)
+* C fetches this list by asking B for the list of files it has
+* A chooses a file to stream
+* B and C interact to stream the file one character at a time
+* A can pause and play to interrupt and resume the entire streaming process
+* Finishing the file resets the stream and asks the user to stream a new file
